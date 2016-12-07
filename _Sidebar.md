@@ -1,3 +1,5 @@
+* Basic principles
+* Project layout
 * Guidelines
     * HTML
     * CSS
